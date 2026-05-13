@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="12dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Summary Cards -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginBottom="12dp">
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                android:orientation="vertical" android:gravity="center" android:background="#f8f9fa" android:padding="8dp" android:layout_marginEnd="4dp">
+                <TextView android:id="@+id/valSamples" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="0" android:textSize="20sp" android:textStyle="bold" android:textColor="#2c3e50"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Samples" android:textSize="11sp" android:textColor="#7f8c8d"/>
+            </LinearLayout>
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                android:orientation="vertical" android:gravity="center" android:background="#f8f9fa" android:padding="8dp" android:layout_marginEnd="4dp">
+                <TextView android:id="@+id/valAngles" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="0" android:textSize="20sp" android:textStyle="bold" android:textColor="#2c3e50"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Angles" android:textSize="11sp" android:textColor="#7f8c8d"/>
+            </LinearLayout>
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                android:orientation="vertical" android:gravity="center" android:background="#f8f9fa" android:padding="8dp">
+                <TextView android:id="@+id/valErrors" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="0" android:textSize="20sp" android:textStyle="bold" android:textColor="#2c3e50"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Errors" android:textSize="11sp" android:textColor="#7f8c8d"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Joint Angle Cards -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/jointAngleGrid"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Angle Line Chart -->
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Joint Angle History" android:textStyle="bold" android:layout_marginBottom="4dp"/>
+
+        <com.github.mikephil.charting.charts.LineChart
+            android:id="@+id/angleLineChart"
+            android:layout_width="match_parent"
+            android:layout_height="250dp"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Recent Sensor Samples -->
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Recent Sensor Samples" android:textStyle="bold" android:layout_marginBottom="4dp"/>
+
+        <HorizontalScrollView android:layout_width="match_parent" android:layout_height="200dp"
+            android:layout_marginBottom="12dp">
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/sampleList"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"/>
+        </HorizontalScrollView>
+
+        <!-- Target Angles Log -->
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Target Angles Log" android:textStyle="bold" android:layout_marginBottom="4dp"/>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/angleList"
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Errors -->
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Errors" android:textStyle="bold" android:layout_marginBottom="4dp"/>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/errorList"
+            android:layout_width="match_parent"
+            android:layout_height="150dp"/>
+
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

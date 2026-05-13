@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_auth" android:title="Auth" android:icon="@android:drawable/ic_menu_myplaces" />
+    <item android:id="@+id/nav_session" android:title="Session" android:icon="@android:drawable/ic_menu_manage" />
+    <item android:id="@+id/nav_data" android:title="Data" android:icon="@android:drawable/ic_menu_gallery" />
+    <item android:id="@+id/nav_reco" android:title="AI" android:icon="@android:drawable/ic_menu_info_details" />
+    <item android:id="@+id/nav_log" android:title="Log" android:icon="@android:drawable/ic_menu_recent_history" />
+</menu>

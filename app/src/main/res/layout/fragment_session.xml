@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Data Source Mode -->
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Data Source" android:textStyle="bold" android:layout_marginBottom="8dp"/>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginBottom="4dp">
+            <Button android:id="@+id/btnModeSim" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:text="Simulator" android:layout_marginEnd="4dp"/>
+            <Button android:id="@+id/btnModeReal" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:text="Real BLE" android:enabled="false"/>
+        </LinearLayout>
+
+        <TextView android:id="@+id/modeStatus" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Mode: Simulator" android:textSize="12sp" android:textColor="#7f8c8d" android:layout_marginBottom="8dp"/>
+
+        <!-- BLE Config -->
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Sensor MAC Addresses (one per line)" android:textStyle="bold" android:layout_marginBottom="4dp"/>
+
+        <EditText android:id="@+id/bleAddresses" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="d2:26:08:77:94:1b" android:inputType="textMultiLine" android:minLines="2" android:maxLines="4"
+            android:fontFamily="monospace" android:textSize="13sp" android:layout_marginBottom="4dp"/>
+
+        <Button android:id="@+id/btnApplySensors" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Apply" android:layout_marginBottom="8dp"/>
+
+        <TextView android:id="@+id/bleConfigStatus" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textSize="12sp" android:layout_marginBottom="16dp"/>
+
+        <!-- Exercise Type -->
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Exercise Type" android:textStyle="bold" android:layout_marginBottom="4dp"/>
+
+        <EditText android:id="@+id/exerciseType" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="bend_knee_10" android:layout_marginBottom="8dp"/>
+
+        <!-- Binding Method -->
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Sensor Binding Method" android:textStyle="bold" android:layout_marginBottom="4dp"/>
+
+        <Spinner android:id="@+id/bindMode" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Sensor-Joint Mapping -->
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Sensor-Joint Mapping (JSON)" android:textStyle="bold" android:layout_marginBottom="4dp"/>
+
+        <EditText android:id="@+id/sensorMapping" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text='{"SIM_SENSOR_A": "left_knee", "SIM_SENSOR_B": "left_knee"}'
+            android:inputType="textMultiLine" android:minLines="2" android:maxLines="5"
+            android:fontFamily="monospace" android:textSize="12sp" android:layout_marginBottom="12dp"/>
+
+        <!-- Start/Stop -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginBottom="8dp">
+            <Button android:id="@+id/btnStart" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:text="Start Session" android:layout_marginEnd="4dp"/>
+            <Button android:id="@+id/btnStop" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:text="Stop Session" android:enabled="false"/>
+        </LinearLayout>
+
+        <TextView android:id="@+id/sessionStatus" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="No active session" android:padding="12dp" android:background="#d4edfa" android:textColor="#2980b9"/>
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="120dp" android:layout_height="wrap_content"
+    android:orientation="vertical" android:gravity="center" android:padding="8dp"
+    android:background="#f8f9fa" android:layout_marginEnd="8dp">
+    <TextView android:id="@+id/angleValue" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:textSize="20sp" android:textStyle="bold" android:textColor="#2c3e50"/>
+    <TextView android:id="@+id/jointName" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:textSize="11sp" android:textColor="#7f8c8d"/>
+</LinearLayout>

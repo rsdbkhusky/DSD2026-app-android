@@ -1,0 +1,17 @@
+# Build outputs
+build/
+app/build/
+
+# IDE
+.idea/
+*.iml
+
+# Local config
+local.properties
+
+# S1 original code (read-only reference)
+S1_ori/
+
+# OS
+.DS_Store
+Thumbs.db

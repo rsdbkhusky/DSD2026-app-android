@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <Button android:id="@+id/btnClearLog" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Clear Log" android:layout_marginBottom="8dp"/>
+
+    <ScrollView android:id="@+id/logScrollView" android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:background="#2c3e50" android:padding="12dp">
+        <TextView android:id="@+id/logTextView" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textColor="#ecf0f1" android:fontFamily="monospace" android:textSize="12sp"/>
+    </ScrollView>
+</LinearLayout>
